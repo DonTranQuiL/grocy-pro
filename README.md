@@ -316,6 +316,12 @@ Or download diagnostics from the entry (the API key and URL are redacted).
 - **[grocy-rewrite](https://github.com/DonTranQuiL/grocy-rewrite)** was an earlier work-in-progress rewrite (it still uses the old `grocy` domain). Grocy Pro 3.0 is the maintained version; don't install both.
 - **[custom-components/grocy](https://github.com/custom-components/grocy)** is the original integration this project started from. It is no longer in the HACS default list.
 
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/grocy-pro/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/grocy-pro/security/policy) to report a security issue privately.
+
 ## Credits
 
 - [Grocy](https://grocy.info) by Bernd Bestel: "ERP beyond your fridge"
