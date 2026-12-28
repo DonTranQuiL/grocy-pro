@@ -193,3 +193,13 @@ def no_blocking_io_in_loop(monkeypatch: pytest.MonkeyPatch):
         monkeypatch.setattr(obj, attr, guard(getattr(obj, attr), attr))
     yield found
     assert not found, f"blocking calls in the event loop: {found}"
+
+
+@pytest.fixture(autouse=True, scope="session")
+def mock_bluetooth_adapters():
+    """Skip Bluetooth adapter mocking (this integration does not use Bluetooth).
+
+    habluetooth 10 removed util.recover_adapter, which the
+    pytest-homeassistant-custom-component fixture still patches.
+    """
+    return
